@@ -220,6 +220,8 @@
             Controls.Add(tblProductForm);
             Name = "ProductForm";
             Text = "s";
+            Load += ProductForm_Load;
+            Click += ProductForm_Click;
             tblProductForm.ResumeLayout(false);
             tblProductForm.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDownPrice).EndInit();

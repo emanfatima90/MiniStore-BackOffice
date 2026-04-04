@@ -93,5 +93,15 @@ namespace App.WindowsApp.Forms
         {
             this.Close();
         }
+
+        private void ProductForm_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ProductForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
