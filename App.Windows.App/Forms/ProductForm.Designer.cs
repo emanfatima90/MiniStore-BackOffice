@@ -86,7 +86,7 @@
             lblName.Location = new Point(3, 0);
             lblName.Name = "lblName";
             lblName.Size = new Size(59, 25);
-            lblName.TabIndex = 0;
+            lblName.TabIndex = 6;
             lblName.Text = "Name";
             // 
             // lblCateogry
@@ -95,7 +95,7 @@
             lblCateogry.Location = new Point(3, 30);
             lblCateogry.Name = "lblCateogry";
             lblCateogry.Size = new Size(84, 25);
-            lblCateogry.TabIndex = 1;
+            lblCateogry.TabIndex = 7;
             lblCateogry.Text = "Cateogry";
             // 
             // lblPrice
@@ -104,7 +104,7 @@
             lblPrice.Location = new Point(3, 60);
             lblPrice.Name = "lblPrice";
             lblPrice.Size = new Size(49, 25);
-            lblPrice.TabIndex = 2;
+            lblPrice.TabIndex = 8;
             lblPrice.Text = "Price";
             // 
             // lblStock
@@ -113,7 +113,7 @@
             lblStock.Location = new Point(3, 90);
             lblStock.Name = "lblStock";
             lblStock.Size = new Size(55, 25);
-            lblStock.TabIndex = 3;
+            lblStock.TabIndex = 9;
             lblStock.Text = "Stock";
             // 
             // lblStatus
@@ -122,7 +122,7 @@
             lblStatus.Location = new Point(3, 120);
             lblStatus.Name = "lblStatus";
             lblStatus.Size = new Size(60, 25);
-            lblStatus.TabIndex = 4;
+            lblStatus.TabIndex = 10;
             lblStatus.Text = "Status";
             // 
             // lblID
@@ -131,7 +131,7 @@
             lblID.Location = new Point(3, 150);
             lblID.Name = "lblID";
             lblID.Size = new Size(30, 25);
-            lblID.TabIndex = 5;
+            lblID.TabIndex = 11;
             lblID.Text = "ID";
             // 
             // txtName
@@ -140,7 +140,7 @@
             txtName.Location = new Point(166, 3);
             txtName.Name = "txtName";
             txtName.Size = new Size(812, 31);
-            txtName.TabIndex = 6;
+            txtName.TabIndex = 0;
             // 
             // txtID
             // 
@@ -148,7 +148,7 @@
             txtID.Location = new Point(166, 153);
             txtID.Name = "txtID";
             txtID.Size = new Size(812, 31);
-            txtID.TabIndex = 7;
+            txtID.TabIndex = 5;
             // 
             // cmbCategory
             // 
@@ -156,21 +156,21 @@
             cmbCategory.Location = new Point(166, 33);
             cmbCategory.Name = "cmbCategory";
             cmbCategory.Size = new Size(812, 33);
-            cmbCategory.TabIndex = 8;
+            cmbCategory.TabIndex = 1;
             // 
             // numericUpDownPrice
             // 
             numericUpDownPrice.Location = new Point(166, 63);
             numericUpDownPrice.Name = "numericUpDownPrice";
             numericUpDownPrice.Size = new Size(812, 31);
-            numericUpDownPrice.TabIndex = 9;
+            numericUpDownPrice.TabIndex = 2;
             // 
             // numericUpDownStock
             // 
             numericUpDownStock.Location = new Point(166, 93);
             numericUpDownStock.Name = "numericUpDownStock";
             numericUpDownStock.Size = new Size(812, 31);
-            numericUpDownStock.TabIndex = 10;
+            numericUpDownStock.TabIndex = 3;
             // 
             // cmbStatus
             // 
@@ -179,7 +179,7 @@
             cmbStatus.Location = new Point(166, 123);
             cmbStatus.Name = "cmbStatus";
             cmbStatus.Size = new Size(812, 33);
-            cmbStatus.TabIndex = 11;
+            cmbStatus.TabIndex = 4;
             // 
             // flpProduct
             // 
@@ -196,7 +196,7 @@
             btnSave.Location = new Point(863, 3);
             btnSave.Name = "btnSave";
             btnSave.Size = new Size(112, 34);
-            btnSave.TabIndex = 0;
+            btnSave.TabIndex = 1;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = true;
             btnSave.Click += btnSave_Click;
@@ -206,7 +206,7 @@
             btnCancel.Location = new Point(745, 3);
             btnCancel.Name = "btnCancel";
             btnCancel.Size = new Size(112, 34);
-            btnCancel.TabIndex = 1;
+            btnCancel.TabIndex = 0;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = true;
             btnCancel.Click += btnCancel_Click;
@@ -219,7 +219,7 @@
             Controls.Add(flpProduct);
             Controls.Add(tblProductForm);
             Name = "ProductForm";
-            Text = "ProductForm";
+            Text = "s";
             tblProductForm.ResumeLayout(false);
             tblProductForm.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDownPrice).EndInit();
